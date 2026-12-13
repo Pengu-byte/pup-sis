@@ -1,0 +1,6 @@
+{
+  "name": "PUP SIS Student Portal — PUPQC",
+  "description": "Interactive mobile student portal prototype for Polytechnic University of the Philippines – Quezon City Campus (Commonwealth).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
